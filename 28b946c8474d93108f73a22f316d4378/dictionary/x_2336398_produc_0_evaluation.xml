@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="5e41ee044701d3108f73a22f316d432c" extends="task" label="Evaluation" max_length="40" name="x_2336398_produc_0_evaluation" type="collection">
+        <element label="Evaluation Completed" max_length="40" name="evaluation_completed" type="boolean"/>
+        <element choice="1" label="Rate" max_length="40" name="rate" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Neither" sequence="400" value="neither"/>
+                <element inactive_on_update="false" label="Very bad" sequence="600" value="very_bad"/>
+                <element inactive_on_update="false" label="Bad" sequence="500" value="bad"/>
+                <element inactive_on_update="false" label="Very good" sequence="200" value="very_good"/>
+                <element inactive_on_update="false" label="Great" sequence="100" value="great"/>
+                <element inactive_on_update="false" label="Good" sequence="300" value="good"/>
+            </choice>
+        </element>
+        <element choice="1" label="Reward" max_length="40" name="reward" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Gift Card" sequence="100" value="gift_card"/>
+                <element inactive_on_update="false" label="Credit card points" sequence="200" value="credit_card_points"/>
+            </choice>
+        </element>
+        <element label="Product" max_length="32" name="product" reference="x_2336398_produc_0_product" type="reference"/>
+        <element label="Reproval reason" max_length="1000" name="reproval_reason" type="string"/>
+    </element>
+</database>

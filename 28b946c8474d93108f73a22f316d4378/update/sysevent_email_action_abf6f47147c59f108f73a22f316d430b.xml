@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysevent_email_action">
+    <sysevent_email_action action="INSERT_OR_UPDATE">
+        <action_insert>false</action_insert>
+        <action_update>false</action_update>
+        <active>true</active>
+        <advanced_condition/>
+        <affected_field_on_event/>
+        <category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+        <collection>x_2336398_produc_0_evaluation</collection>
+        <condition/>
+        <content_type>text/html</content_type>
+        <default_digest>false</default_digest>
+        <default_interval/>
+        <description/>
+        <digest_from/>
+        <digest_html/>
+        <digest_reply_to/>
+        <digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+        <digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+        <digest_subject/>
+        <digest_template/>
+        <digest_text/>
+        <digest_type>single</digest_type>
+        <digestable>false</digestable>
+        <enable_dynamic_translation>false</enable_dynamic_translation>
+        <event_name>activate.life.cycle.migration</event_name>
+        <event_parm_1>false</event_parm_1>
+        <event_parm_2>false</event_parm_2>
+        <exclude_delegates>false</exclude_delegates>
+        <force_delivery>false</force_delivery>
+        <from/>
+        <generation_type>triggered</generation_type>
+        <importance/>
+        <include_attachments>false</include_attachments>
+        <item>event.parm1</item>
+        <item_table/>
+        <mandatory>false</mandatory>
+        <message/>
+        <message_html><![CDATA[<table style="background-color: #eef2f6; padding: 48px 16px;" role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td align="center"><!-- Main Card -->
+<table style="max-width: 560px; width: 100%; background-color: #ffffff; border-radius: 20px; overflow: hidden; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);" role="presentation" border="0" width="560" cellspacing="0" cellpadding="0"><!-- Top Dark Slate Header -->
+<tbody>
+<tr>
+<td style="background-color: #0f172a; padding: 28px 36px;">
+<table role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td align="left" valign="middle"><span style="display: inline-block; background-color: rgba(52, 211, 153, 0.16); color: #6ee7b7; font-size: 12px; font-weight: 600; letter-spacing: 0.4px; padding: 5px 12px; border-radius: 999px;"> Evaluation Approved </span></td>
+<td style="font-size: 13px; font-weight: 500; color: #94a3b8;" align="right" valign="middle">${number}</td>
+</tr>
+</tbody>
+</table>
+<h1 style="margin: 18px 0 0 0; font-size: 24px; font-weight: bold; line-height: 1.3; color: #ffffff; letter-spacing: -0.4px;">Awesome news &mdash; you earned a reward! ]]>🎁<![CDATA[</h1>
+</td>
+</tr>
+<!-- Main Content -->
+<tr>
+<td style="padding: 36px;">
+<p style="margin: 0 0 24px 0; font-size: 15px; line-height: 1.65; color: #475569;">Hey <strong style="color: #0f172a;">${opened_by.name}</strong>! Your evaluation for <strong style="color: #0f172a;">${product.name}</strong> just got the green light, and your reward is officially on its way.</p>
+<!-- Reward Highlight Card -->
+<table style="background-color: #ecfdf5; border-radius: 14px; margin-bottom: 16px;" role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="padding: 22px 24px;">
+<table role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="font-size: 32px; line-height: 1;" valign="middle" width="48">]]>🎁<![CDATA[</td>
+<td style="padding-left: 12px;" valign="middle">
+<p style="margin: 0 0 4px 0; font-size: 11px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; color: #047857;">Your Reward</p>
+<p style="margin: 0; font-size: 22px; font-weight: bold; line-height: 1.3; color: #064e3b; letter-spacing: -0.3px;">${reward}</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Bento Info Grid (2x2) -->
+<table style="background-color: #f8fafc; border-radius: 14px; margin-bottom: 28px;" role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="padding: 18px 20px; border-right: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;" valign="top" width="50%">
+<p style="margin: 0 0 4px 0; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; color: #64748b;">Evaluation ID</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #0f172a;">${number}</p>
+</td>
+<td style="padding: 18px 20px; border-bottom: 1px solid #e2e8f0;" valign="top" width="50%">
+<p style="margin: 0 0 4px 0; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; color: #64748b;">Customer Name</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #0f172a;">${opened_by.name}</p>
+</td>
+</tr>
+<tr>
+<td style="padding: 18px 20px; border-right: 1px solid #e2e8f0;" valign="top" width="50%">
+<p style="margin: 0 0 4px 0; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; color: #64748b;">Product Brand</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #0f172a;">${product.branding}</p>
+</td>
+<td style="padding: 18px 20px;" valign="top" width="50%">
+<p style="margin: 0 0 4px 0; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; color: #64748b;">Product Name</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #0f172a;">${product.name}</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p style="margin: 0; font-size: 14px; line-height: 1.65; color: #64748b;">Thanks a ton for sharing your evaluation with us! If you have any questions about your reward, just reach out to our team.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- End Main Card --> <!-- Minimal Footer -->
+<table style="max-width: 560px; width: 100%;" role="presentation" border="0" width="560" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="padding: 22px 16px 0 16px; font-size: 12px; line-height: 1.5; color: #94a3b8;" align="center">This is an automated notification. Please do not reply directly to this email.</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>]]></message_html>
+        <message_list/>
+        <message_text/>
+        <name>Approved Evaluation</name>
+        <omit_watermark>false</omit_watermark>
+        <order>100</order>
+        <push_message_only>false</push_message_only>
+        <recipient_fields>opened_by</recipient_fields>
+        <recipient_groups/>
+        <recipient_users/>
+        <reply_to/>
+        <send_self>true</send_self>
+        <sms_alternate/>
+        <style/>
+        <subject>Congratulations! Your product  ${product.name}  review has been approved!</subject>
+        <subscribable>false</subscribable>
+        <sys_class_name>sysevent_email_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 16:57:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>abf6f47147c59f108f73a22f316d430b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Approved Evaluation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product  Evaluation" source="x_2336398_produc_0">28b946c8474d93108f73a22f316d4378</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product  Evaluation">28b946c8474d93108f73a22f316d4378</sys_scope>
+        <sys_update_name>sysevent_email_action_abf6f47147c59f108f73a22f316d430b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 17:37:42</sys_updated_on>
+        <sys_version>2</sys_version>
+        <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+        <type>email</type>
+        <weight>0</weight>
+    </sysevent_email_action>
+</record_update>

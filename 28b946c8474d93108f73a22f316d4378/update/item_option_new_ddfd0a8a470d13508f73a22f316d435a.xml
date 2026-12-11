@@ -64,7 +64,7 @@
         <record/>
         <record_producer_table>x_2336398_produc_0_evaluation</record_producer_table>
         <reference>x_2336398_produc_0_product</reference>
-        <reference_qual>javascript: new</reference_qual>
+        <reference_qual>javascript:new x_2336398_produc_0.ProdEvalUtils().refQualProduct()</reference_qual>
         <reference_qual_condition/>
         <rich_text/>
         <roles_to_use_also_request_for/>
@@ -85,14 +85,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-10 18:42:17</sys_created_on>
         <sys_id>ddfd0a8a470d13508f73a22f316d435a</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name>Which product do you want to evaluate?</sys_name>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Product  Evaluation">28b946c8474d93108f73a22f316d4378</sys_scope>
         <sys_update_name>item_option_new_ddfd0a8a470d13508f73a22f316d435a</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-10 19:47:48</sys_updated_on>
+        <sys_updated_on>2026-12-11 14:03:07</sys_updated_on>
         <table/>
         <tooltip/>
         <topic_block/>

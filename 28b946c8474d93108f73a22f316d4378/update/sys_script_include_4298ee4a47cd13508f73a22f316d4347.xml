@@ -17,6 +17,7 @@ ProdEvalUtils.prototype = {
 		var evaluateProducts = [];
 		var availableProducts = [];
 		var user = gs.getUserID();
+		var evaluationCount = {};
 
 		// 1- Buscar avaliações do usuário logado.
 
@@ -35,12 +36,38 @@ ProdEvalUtils.prototype = {
 		grProduct.addQuery("sys_id", "NOT IN", stringEvaluateProducts);
 		grProduct.query();
 
-		while(grProduct.next()){
-			availableProducts.push(grProduct.getUniqueValue());
+		// while(grProduct.next()){
+		// 	availableProducts.push(grProduct.getUniqueValue());
 
+		// }
+
+		// 3-  Filtra
+
+		var gaEvaluation = new GlideAggregate("x_2336398_produc_0_product");
+		gaEvaluation.groupBy("product");
+		gaEvaluation.addAggregate("COUNT");
+		gaEvaluation.query();
+
+		while (gaEvaluation.next()){
+			var productId = gaEvaluation.getValue("product");
+			var count  = -parseInt(gaEvaluation.getAggregate("COUNT"));
+			evaluationCount[productId] = count;
 		}
+
+		// 4 - Filtra Produtos
+		while(grProduct.next()){
+			var currentProduct = grProduct.getUniqueValue();
+			var currentCount = evaluationCount[currentProduct] || 0;
+
+			if (currentCount < 5){
+			availableProducts.push(currentProduct);
+			}
+		}
+
 		
-		// 3 - 	Recupera os registros dos produtos disponíveis.
+
+		
+		//5 - Recupera os registros dos produtos disponíveis.
 
 		return "sys_idIN" + availableProducts.join(",");
 
@@ -51,13 +78,13 @@ ProdEvalUtils.prototype = {
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-10 20:31:51</sys_created_on>
         <sys_id>4298ee4a47cd13508f73a22f316d4347</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_name>ProdEvalUtils</sys_name>
         <sys_package display_value="Product  Evaluation" source="x_2336398_produc_0">28b946c8474d93108f73a22f316d4378</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="Product  Evaluation">28b946c8474d93108f73a22f316d4378</sys_scope>
         <sys_update_name>sys_script_include_4298ee4a47cd13508f73a22f316d4347</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 14:46:37</sys_updated_on>
+        <sys_updated_on>2026-12-15 17:37:22</sys_updated_on>
     </sys_script_include>
 </record_update>

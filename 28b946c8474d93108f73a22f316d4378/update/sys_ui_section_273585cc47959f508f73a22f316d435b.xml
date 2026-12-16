@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Via Cep Integration" section_id="273585cc47959f508f73a22f316d435b" sys_domain="global" table="x_2336398_produc_0_store" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>via_cep_integration_status</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-16 17:55:12</sys_created_on>
+            <sys_id>89b7cdc047d59f508f73a22f316d430c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Via Cep Integration" display_value="Via Cep Integration" name="x_2336398_produc_0_store" sys_domain="global" view="Default view">273585cc47959f508f73a22f316d435b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-16 17:55:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-16 17:55:12</sys_created_on>
+            <sys_id>09b7cdc047d59f508f73a22f316d430d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Via Cep Integration" display_value="Via Cep Integration" name="x_2336398_produc_0_store" sys_domain="global" view="Default view">273585cc47959f508f73a22f316d435b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-16 17:55:12</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>via_cep_integration_error_message</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-16 17:55:12</sys_created_on>
+            <sys_id>4db7cdc047d59f508f73a22f316d431a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Via Cep Integration" display_value="Via Cep Integration" name="x_2336398_produc_0_store" sys_domain="global" view="Default view">273585cc47959f508f73a22f316d435b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-16 17:55:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Via Cep Integration</caption>
+            <header>false</header>
+            <name>x_2336398_produc_0_store</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-16 17:44:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>273585cc47959f508f73a22f316d435b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2336398_produc_0_store</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Product  Evaluation" source="x_2336398_produc_0">28b946c8474d93108f73a22f316d4378</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Product  Evaluation">28b946c8474d93108f73a22f316d4378</sys_scope>
+            <sys_update_name>sys_ui_section_273585cc47959f508f73a22f316d435b</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-16 17:44:27</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
